@@ -1,4 +1,4 @@
-# security-class
+# rsa-aes-ssh-exercises
 
 資訊安全課程筆記與 Python Notebook，示範 RSA／AES 混合加解密及 SSH 公鑰交換主題。
 
@@ -39,10 +39,10 @@ SSH Authentication and Public-key Distribution:
 
 
 
-![image](https://github.com/southdog0311/security-class/assets/75650097/8eda7605-5034-4b37-954d-408b9312ec98)
+![image](https://github.com/southdog0311/rsa-aes-ssh-exercises/assets/75650097/8eda7605-5034-4b37-954d-408b9312ec98)
 
 ## 文件依據
 
 本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
 
-[GitHub 專案](https://github.com/southdog0311/security-class)
+[GitHub 專案](https://github.com/southdog0311/rsa-aes-ssh-exercises)
